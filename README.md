@@ -25,3 +25,13 @@ npm run build   # static production build in dist/
 ```
 
 The output is fully static and can be hosted on e.g. GitHub Pages.
+
+## Deployment
+
+Pushing to `main` builds the app and publishes `dist/` to GitHub Pages via
+the workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+Enable it once under **Settings → Pages → Source → GitHub Actions**.
+
+## License
+
+[MIT](LICENSE)
