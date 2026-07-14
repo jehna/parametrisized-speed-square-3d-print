@@ -3,6 +3,8 @@
 A web app that generates a 3D-printable speed square (rafter square) of any
 size, with two-color markings, and lets you download print-ready STL files.
 
+**Live app: https://jehna.github.io/parametrisized-speed-square-3d-print/**
+
 - Geometry is built entirely in the browser with [manifold-3d](https://github.com/elalish/manifold) (WASM CSG); preview with Three.js.
 - The triangle is split into three parts: a thin bottom text layer (markings
   cut through, mirrored so they read correctly from below), a solid core, and
